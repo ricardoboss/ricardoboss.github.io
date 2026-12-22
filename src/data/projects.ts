@@ -2,6 +2,39 @@ import type { Project } from "../types"
 
 export const projects = [
   {
+    title: "Flugrunde",
+    source: "closed",
+    kind: "app",
+    description: "Flight scheduling and cost-sharing requests for private pilots and their friends.",
+    languages: ["Dart"],
+    frameworks: ["Flutter"],
+    platforms: ["Web"],
+    links: [{ label: "Homepage", href: "https://flugrunde.de/" }],
+  },
+  {
+    title: "Aviators Platform",
+    source: "closed",
+    kind: "tool",
+    description: "A shared API platform providing aviation data and backend services for pilot applications.",
+    languages: ["C#"],
+    frameworks: [".NET", "Blazor"],
+    platforms: ["Docker", "PostgreSQL", "Web"],
+    links: [{ label: "Homepage", href: "https://aviators-platform.eu/" }],
+  },
+  {
+    title: "Kiota.MSBuild",
+    source: "open",
+    kind: "library",
+    description: "MSBuild targets that generate and update Kiota API clients as part of .NET builds.",
+    languages: ["C#"],
+    frameworks: [".NET"],
+    platforms: [],
+    links: [
+      { label: "NuGet", href: "https://www.nuget.org/packages/Kiota.MSBuild" },
+      { label: "Source", href: "https://github.com/ricardoboss/Kiota.MSBuild" },
+    ],
+  },
+  {
     title: "großkreis",
     source: "closed",
     kind: "app",
